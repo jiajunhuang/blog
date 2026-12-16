@@ -33,4 +33,4 @@ worker就会fork出多少个进程来处理任务，所以这个配置在迁移�
 
 参考资料：
 
-- [Gunicorn官方文档](https://docs.gunicorn.org/en/latest/design.html)
+- [Gunicorn官方文档](https://gunicorn.org/design/)
